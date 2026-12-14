@@ -19,6 +19,7 @@ This library only identifies patterns. It contains no trading strategy, entries,
 | Volume imbalance | [volume-imbalance](definitions/volume-imbalance.md) | `ict_blocks/volume_imbalance.py` |
 | Fair value gap (FVG) | [fair-value-gap](definitions/fair-value-gap.md) | `ict_blocks/fair_value_gap.py` |
 | Inversion fair value gap (IFVG) | [inversion-fair-value-gap](definitions/inversion-fair-value-gap.md) | `ict_blocks/inversion_fair_value_gap.py` |
+| Balanced price range (BPR) | [balanced-price-range](definitions/balanced-price-range.md) | `ict_blocks/balanced_price_range.py` |
 | Order block, 2016 variant | [order-block-2016](definitions/order-block-2016.md) | `ict_blocks/order_block_2016.py` |
 | Order block, 2022 variant | [order-block-2022](definitions/order-block-2022.md) | `ict_blocks/order_block_2022.py` |
 | Order block, combined 2016 + 2022 | [order-block-combined](definitions/order-block-combined.md) | `ict_blocks/order_block_combined.py` |
