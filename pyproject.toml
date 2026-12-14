@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ict-building-blocks"
+version = "0.1.0"
+description = "Definitions and zero-lookahead detectors for ICT price-action building blocks"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.9"
+dependencies = []
+
+[tool.setuptools]
+packages = ["ict_blocks"]
