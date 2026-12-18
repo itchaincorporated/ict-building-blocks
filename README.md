@@ -37,6 +37,16 @@ This library only identifies patterns. It contains no trading strategy, entries,
 | Draw on liquidity | [draw-on-liquidity](definitions/draw-on-liquidity.md) | `ict_blocks/draw_on_liquidity.py` |
 | SMT divergence | [smt-divergence](definitions/smt-divergence.md) | `ict_blocks/smt_cycle.py` |
 
+## Interactive explorers
+
+Static pages in [`docs/`](docs/), for GitHub Pages from `main` / `/docs`:
+
+- [Landing page](https://itchaincorporated.github.io/ict-building-blocks/)
+- [NQ 4-hour candle anatomy](https://itchaincorporated.github.io/ict-building-blocks/nq-4h-candle-anatomy.html) — nine 4-hour ET windows, 2010–2026
+- [NQ 1-hour candle anatomy](https://itchaincorporated.github.io/ict-building-blocks/nq-1h-candle-anatomy.html) — 45 one-hour ET windows on a 30-minute grid, 2010–2026
+
+Both use NQ front-month 1-minute bars and show close direction, the time of the high and the low, and distance from the open.
+
 ## Install
 
 The package is plain Python (3.9 or newer) with no dependencies.
