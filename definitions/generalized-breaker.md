@@ -1,3 +1,5 @@
+English | [中文](zh-CN/generalized-breaker.md) | [日本語](ja/generalized-breaker.md) | [Русский](ru/generalized-breaker.md)
+
 # Generalized Breaker
 
 A library variant of the [breaker block](breaker-block.md) that does not require a sweep of a monthly, weekly or daily level. Instead, an earlier swing on the chart timeframe is the swing that gets raided.

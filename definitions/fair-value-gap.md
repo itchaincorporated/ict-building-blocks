@@ -1,3 +1,5 @@
+English | [中文](zh-CN/fair-value-gap.md) | [日本語](ja/fair-value-gap.md) | [Русский](ru/fair-value-gap.md)
+
 # Fair Value Gap (FVG)
 
 Concept popularized by ICT. The rules for ties, time gaps, fills and the volume-imbalance extension below are choices of this library.

@@ -1,3 +1,5 @@
+English | [中文](zh-CN/swing-points.md) | [日本語](ja/swing-points.md) | [Русский](ru/swing-points.md)
+
 # Swing High and Swing Low
 
 Concept popularized by ICT. The equal-high/equal-low handling below is a rule choice of this library, because ICT gives no rule for ties.

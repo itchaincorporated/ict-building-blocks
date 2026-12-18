@@ -1,3 +1,5 @@
+English | [中文](zh-CN/order-block-combined.md) | [日本語](ja/order-block-combined.md) | [Русский](ru/order-block-combined.md)
+
 # Order Block, Combined 2016 + 2022
 
 A library variant that takes the location rule of the [2016 order block](order-block-2016.md) (a run before a liquidity sweep) and the confirmation rule of the [2022 order block](order-block-2022.md) (delivery flip plus confirming fair value gap). The bullish case is written out; the bearish case is the mirror.

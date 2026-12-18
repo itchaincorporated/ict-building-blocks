@@ -1,3 +1,5 @@
+English | [中文](zh-CN/generalized-failure-swing.md) | [日本語](ja/generalized-failure-swing.md) | [Русский](ru/generalized-failure-swing.md)
+
 # Generalized Failure Swing
 
 Concept popularized by ICT. A failure swing is a swing followed by a retest that fails to go beyond it (an M shape at highs, a W shape at lows), confirmed by a displacement break through the swing between them.

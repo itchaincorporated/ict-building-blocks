@@ -1,3 +1,5 @@
+English | [中文](zh-CN/equal-highs-lows.md) | [日本語](ja/equal-highs-lows.md) | [Русский](ru/equal-highs-lows.md)
+
 # Equal Highs and Equal Lows
 
 Concept popularized by ICT. ICT gives no numeric tolerance for "equal" or "relatively equal"; the tolerances below are parameter choices of this library. An exact match and a near match are treated the same way.

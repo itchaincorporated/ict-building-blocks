@@ -1,3 +1,5 @@
+English | [中文](zh-CN/suspension-block.md) | [日本語](ja/suspension-block.md) | [Русский](ru/suspension-block.md)
+
 # Suspension Block (SB)
 
 A term used by ICT in recent lecture videos, which do not state an exact rule. Every rule below is a choice of this library.
