@@ -1,3 +1,5 @@
+English | [中文](zh-CN/inversion-fair-value-gap.md) | [日本語](ja/inversion-fair-value-gap.md) | [Русский](ru/inversion-fair-value-gap.md)
+
 # Inversion Fair Value Gap (IFVG)
 
 Concept popularized by ICT. ICT uses the idea of a broken fair value gap acting the other way without publishing an exact rule, so the rules below are choices of this library.

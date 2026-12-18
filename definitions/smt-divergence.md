@@ -1,3 +1,5 @@
+English | [中文](zh-CN/smt-divergence.md) | [日本語](ja/smt-divergence.md) | [Русский](ru/smt-divergence.md)
+
 # SMT Divergence (Smart Money Technique)
 
 Concept popularized by ICT: when correlated markets that normally move together stop doing so, the divergence ("crack in correlation") is read as information about relative strength or weakness. ICT gives no numeric rule for which swings to compare, so this library uses fixed time cycles. The cycle choices below are parameter choices.

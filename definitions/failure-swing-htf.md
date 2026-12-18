@@ -1,3 +1,5 @@
+English | [中文](zh-CN/failure-swing-htf.md) | [日本語](ja/failure-swing-htf.md) | [Русский](ru/failure-swing-htf.md)
+
 # Failure Swing at a Higher-Timeframe Level
 
 Everything on [generalized-failure-swing](generalized-failure-swing.md) applies (A, L, B, displacement, candle limit, zone). This version adds a monthly, weekly or daily level at A and a minimum height for B. The bearish case is written out; the bullish case is the mirror.

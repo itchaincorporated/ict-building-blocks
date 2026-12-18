@@ -1,3 +1,5 @@
+English | [中文](zh-CN/balanced-price-range.md) | [日本語](ja/balanced-price-range.md) | [Русский](ru/balanced-price-range.md)
+
 # Balanced Price Range (BPR)
 
 Concept from ICT (Inner Circle Trader): a balanced price range is the area where a bullish fair value gap and a bearish fair value gap overlap. ICT does not publish one exact mechanical rule for pairing the two gaps, so the pairing, distance and invalidation rules below are choices of this library.

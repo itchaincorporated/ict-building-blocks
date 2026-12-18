@@ -1,3 +1,5 @@
+English | [中文](zh-CN/liquidity.md) | [日本語](ja/liquidity.md) | [Русский](ru/liquidity.md)
+
 # Liquidity
 
 Concept popularized by ICT: resting orders such as buy stops above old highs (buy-side liquidity) and sell stops below old lows (sell-side liquidity). ICT also names equal highs and lows, round numbers and trendlines as sources.

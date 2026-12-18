@@ -1,3 +1,5 @@
+English | [中文](zh-CN/premium-discount.md) | [日本語](ja/premium-discount.md) | [Русский](ru/premium-discount.md)
+
 # Premium and Discount
 
 Concept popularized by ICT: within a price range, the upper half is premium and the lower half is discount, divided by equilibrium, the midpoint of the range. ICT does not fix which swings bound the range, so this page gives one exact rule.

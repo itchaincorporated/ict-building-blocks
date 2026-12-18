@@ -1,3 +1,5 @@
+English | [中文](zh-CN/market-structure-shift.md) | [日本語](ja/market-structure-shift.md) | [Русский](ru/market-structure-shift.md)
+
 # Market Structure Shift (MSS)
 
 Concept popularized by ICT: a decisive move that breaks a recent swing in the opposite direction, often after liquidity has been taken. ICT describes the close beyond the swing as preferred; this library requires it, and also requires a liquidity sweep first. The bullish case is written out; the bearish case is the mirror.

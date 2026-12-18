@@ -1,3 +1,5 @@
+English | [中文](zh-CN/change-in-state-of-delivery.md) | [日本語](ja/change-in-state-of-delivery.md) | [Русский](ru/change-in-state-of-delivery.md)
+
 # Change in State of Delivery (CISD)
 
 Concept popularized by ICT, who describes it within order block teaching: a series of same-direction candles begins at the open of its first candle, and when price trades back through that opening price, the state of delivery has changed. This library also requires a liquidity sweep first. The bullish case is written out; the bearish case is the mirror.

@@ -1,3 +1,5 @@
+English | [中文](zh-CN/breaker-block.md) | [日本語](ja/breaker-block.md) | [Русский](ru/breaker-block.md)
+
 # Breaker Block
 
 Concept popularized by ICT. A breaker forms when price takes liquidity beyond an old low (or high) and then breaks back through the swing that formed before that sweep. The exact rules below are choices of this library.

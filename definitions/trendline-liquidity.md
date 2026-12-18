@@ -1,3 +1,5 @@
+English | [中文](zh-CN/trendline-liquidity.md) | [日本語](ja/trendline-liquidity.md) | [Русский](ru/trendline-liquidity.md)
+
 # Trendline Liquidity
 
 Concept popularized by ICT: a diagonal line drawn along swing lows or swing highs is treated as marking resting stop orders beyond it, rather than as support or resistance.

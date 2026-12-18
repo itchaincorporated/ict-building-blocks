@@ -1,3 +1,5 @@
+English | [中文](zh-CN/draw-on-liquidity.md) | [日本語](ja/draw-on-liquidity.md) | [Русский](ru/draw-on-liquidity.md)
+
 # Draw on Liquidity (DOL)
 
 Concept popularized by ICT: a resting pool of liquidity that price may be drawn toward. ICT treats the choice of draw as a judgement call; this page lists measurable candidates instead and never picks one.
