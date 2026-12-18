@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ICT Building Blocks</title>
+<style>
+:root{--bg:#f7f7f8;--card:#fff;--text:#1c1c1f;--text2:#4a4a52;--text3:#7a7a84;--border:#e2e2e6;--border2:#c8c8d0;--accent:#3b7dd8;}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:14px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+main{max-width:720px;margin:0 auto;padding:24px 20px 60px}
+h1{font-size:24px;margin:0 0 6px;font-weight:600}
+h2{font-size:17px;margin:0 0 6px;font-weight:600}
+.summary{color:var(--text2);margin:0 0 18px}
+.kicker{font-size:11.5px;color:var(--text3);font-weight:600;text-transform:uppercase;letter-spacing:.03em;margin:0 0 8px}
+.card{display:block;background:var(--card);border:1px solid var(--border);border-radius:10px;padding:16px 18px;margin:0 0 12px;color:inherit;text-decoration:none}
+.card:hover{border-color:var(--border2)}
+.card:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.card h2{color:var(--accent)}
+.card p{margin:0;color:var(--text2)}
+.meta{color:var(--text3);font-size:12.5px;margin:8px 0 0}
+.repo{margin:18px 0 0}
+.repo a{color:var(--accent)}
+.repo a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+footer{color:var(--text3);font-size:12px;margin-top:22px}
+footer p{margin:0 0 8px}
+</style>
+</head>
+<body>
+<main>
+<p class="kicker">ICT Building Blocks</p>
+<h1>NQ candle anatomy</h1>
+<p class="summary">Two self-contained pages for NQ front-month 1-minute bars, ET sessions 2010–2026. Each reports close direction, the time of the high and the low, and distance from the open.</p>
+
+<a class="card" href="nq-4h-candle-anatomy.html">
+<h2>4-hour candle anatomy</h2>
+<p>Nine 4-hour ET windows, from 18:00–22:00 through 13:30–17:30, including the overlapping cash-session windows. Up and down close rates, when the high and low print, and how far price travels from the open.</p>
+<p class="meta">9 windows · 2010–2026</p>
+</a>
+
+<a class="card" href="nq-1h-candle-anatomy.html">
+<h2>1-hour candle anatomy</h2>
+<p>Forty-five one-hour ET windows stepped every 30 minutes, from 18:00–19:00 through 16:00–17:00, with a session filter. Same three measures: close direction, time of high and low, and distance from the open.</p>
+<p class="meta">45 windows · 2010–2026</p>
+</a>
+
+<p class="repo"><a href="https://github.com/itchaincorporated/ict-building-blocks">Repository</a></p>
+
+<footer>
+<p>Education and research only. Not financial advice, not a trading recommendation, and not a claim that any pattern is profitable. Trading involves risk of loss.</p>
+<p>ICT (Inner Circle Trader) is a third-party name used only to identify the concepts described in this project. This project is not affiliated with or endorsed by ICT.</p>
+</footer>
+</main>
+</body>
+</html>
