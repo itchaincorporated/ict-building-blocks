@@ -7,7 +7,7 @@ name = "ict-building-blocks"
 version = "0.1.0"
 description = "Definitions and zero-lookahead detectors for ICT price-action building blocks"
 readme = "README.md"
-license = "MIT"
+license = "LicenseRef-MITNC-1.0"
 requires-python = ">=3.9"
 dependencies = []
 

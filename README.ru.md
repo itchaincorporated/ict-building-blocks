@@ -96,4 +96,4 @@ ICT (Inner Circle Trader) — стороннее имя, оно использу
 
 ## Лицензия
 
-[MIT](LICENSE)
+[MIT + NO CLAUDE (MITNC-1.0)](LICENSE)
